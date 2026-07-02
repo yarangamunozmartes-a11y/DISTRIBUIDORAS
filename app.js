@@ -609,7 +609,7 @@ btnAdmin.addEventListener('click', () => {
 // Login
 btnLoginAdmin.addEventListener('click', async () => {
     const clave = claveAdmin.value.trim();
-    if (clave !== 'admin123') {  // 🔑 Cambia esta contraseña
+    if (clave !== 'aunteamoalmendra36') {  // 🔑 Cambia esta contraseña
         alert('Contraseña incorrecta');
         return;
     }
