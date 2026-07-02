@@ -1,0 +1,269 @@
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Perú</title>
+
+    <link rel="stylesheet" href="tyle.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<!--========================================-->
+<!-- HEADER -->
+<!--========================================-->
+
+<header>
+
+    <div class="logo">
+
+        <i class="fa-solid fa-store"></i>
+
+        <div>
+
+            <h1>DISTRIBUIDORAS PERUANAS</h1>
+
+            <p>Encuentra distribuidoras peruanas.</p>
+
+        </div>
+
+    </div>
+
+    <button id="btnRegistrar">
+
+        <i class="fa-solid fa-plus"></i>
+
+        Registrar Empresa
+
+    </button>
+
+</header>
+
+<!--========================================-->
+<!-- BUSCADOR -->
+<!--========================================-->
+
+<section class="busqueda">
+
+    <div class="inputBuscar">
+
+        <i class="fa-solid fa-magnifying-glass"></i>
+
+        <input
+            type="text"
+            id="buscar"
+            placeholder="Buscar empresa...">
+
+    </div>
+
+    <select id="ciudadFiltro">
+
+        <option value="">Todas las ciudades</option>
+
+    </select>
+
+</section>
+
+<!--========================================-->
+<!-- EMPRESAS -->
+<!--========================================-->
+
+<main>
+
+    <div
+        id="contenedorEmpresas"
+        class="contenedorEmpresas">
+
+    </div>
+
+</main>
+
+<!--========================================-->
+<!-- MODAL REGISTRO -->
+<!--========================================-->
+
+<div
+class="modal"
+id="modal">
+
+<div class="modalContenido">
+
+<span id="cerrarModal">
+
+<i class="fa-solid fa-xmark"></i>
+
+</span>
+
+<h2>
+
+Registrar Empresa
+
+</h2>
+
+<form id="formEmpresa">
+
+<input
+type="text"
+id="nombre"
+placeholder="Nombre de la empresa"
+required>
+
+<textarea
+id="descripcion"
+placeholder="Descripción"
+required></textarea>
+
+<select
+id="ciudad"
+required>
+
+<option value="">Seleccione una ciudad</option>
+
+</select>
+
+<input
+type="text"
+id="distrito"
+placeholder="Distrito"
+required>
+
+<input
+type="text"
+id="direccion"
+placeholder="Dirección"
+required>
+
+<input
+type="url"
+id="ubicacion"
+placeholder="Ubicación en Google Maps">
+
+<input
+type="text"
+id="whatsapp"
+placeholder="WhatsApp"
+required>
+
+<input
+type="url"
+id="facebook"
+placeholder="Facebook">
+
+<input
+type="email"
+id="correo"
+placeholder="Correo electrónico">
+
+<label>
+
+Logo de la empresa
+
+</label>
+
+<input
+type="file"
+id="foto"
+accept="image/*"
+required>
+
+<label>
+
+Catálogo PDF
+
+</label>
+
+<input
+type="file"
+id="catalogo"
+accept=".pdf"
+required>
+
+<button
+type="submit">
+
+Registrar Empresa
+
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+<!--========================================-->
+<!-- MENSAJE PAGO -->
+<!--========================================-->
+
+<div
+class="mensajePago"
+id="mensajePago">
+
+<div class="mensajeContenido">
+    <h2>✅ Registro recibido</h2>
+    <p>Realiza el pago de <strong>S/5 mensuales</strong> escaneando el siguiente QR de Yape.</p>
+    <img src="qrmi.jpeg" alt="QR Yape" class="qrYape">
+    <p>Luego, envía el comprobante de pago por WhatsApp para activar tu empresa.</p>
+    <a href="https://wa.me/51967483151?text=Hola%2C%20realic%C3%A9%20el%20pago%20de%20S%2F5%20para%20registrar%20mi%20empresa.%20Adjunto%20el%20comprobante." 
+       target="_blank" 
+       style="display: inline-block; background: #25D366; color: white; padding: 12px 24px; border-radius: 8px; text-decoration: none; font-weight: bold; margin-top: 10px;">
+       <i class="fa-brands fa-whatsapp"></i> Enviar comprobante por WhatsApp
+    </a>
+    <button id="cerrarPago" style="margin-top: 15px;">Aceptar</button>
+</div>
+
+</div>
+
+<!--========================================-->
+<!-- FOOTER -->
+<!--========================================-->
+
+<footer>
+
+<p>
+
+© 2026 Importadoras del Perú
+
+</p>
+
+</footer>
+
+<!--========================================-->
+<!-- PANEL DE ADMINISTRACIÓN (OCULTO) -->
+<!--========================================-->
+<button id="btnAdmin" style="position:fixed; bottom:20px; right:20px; background:#333; color:white; border:none; border-radius:50%; width:50px; height:50px; font-size:20px; cursor:pointer; z-index:9999;">
+    ⚙️
+</button>
+
+<div id="panelAdmin" style="display:none; position:fixed; bottom:80px; right:20px; width:400px; max-height:400px; overflow-y:auto; background:white; border-radius:12px; box-shadow:0 10px 40px rgba(0,0,0,0.3); padding:20px; z-index:9999; font-family:'Poppins',sans-serif;">
+    <h3 style="margin:0 0 15px 0; font-size:18px;">🔑 Panel de Administración</h3>
+    <input type="password" id="claveAdmin" placeholder="Contraseña" style="width:100%; padding:10px; border:1px solid #ddd; border-radius:8px; margin-bottom:15px;">
+    <button id="btnLoginAdmin" style="width:100%; padding:10px; background:#2563eb; color:white; border:none; border-radius:8px; font-weight:600; cursor:pointer;">Acceder</button>
+    <div id="empresasPendientes" style="margin-top:15px; display:none;"></div>
+</div>
+
+<!--========================================-->
+<!-- SUPABASE -->
+<!--========================================-->
+
+<!-- Cambia todos los scripts por uno solo -->
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js"></script>
+<script src="app.js"></script>
+
+</body>
+
+</html>

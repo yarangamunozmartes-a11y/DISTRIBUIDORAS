@@ -1,0 +1,1287 @@
+/*==================================================
+IMPORTADORAS DEL PERÚ
+STYLE.CSS - VERSIÓN OPTIMIZADA
+==================================================*/
+
+/*==================================================
+VARIABLES
+==================================================*/
+:root {
+    --verde: #2E8B57;
+    --verdeHover: #247048;
+    --azul: #2563eb;
+    --azulHover: #1d4ed8;
+    --gris: #f4f6f9;
+    --grisClaro: #fafafa;
+    --grisOscuro: #555;
+    --negro: #1f2937;
+    --blanco: #ffffff;
+    --borde: #e5e7eb;
+    --sombra: 0 8px 25px rgba(0,0,0,.08);
+    --radio: 14px;
+    --maxWidth: 1200px;
+    --paddingMobile: 16px;
+    --paddingTablet: 30px;
+    --paddingDesktop: 8%;
+}
+
+/*==================================================
+RESET
+==================================================*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: var(--gris);
+    color: var(--negro);
+    min-height: 100vh;
+}
+
+/*==================================================
+HEADER - RESPONSIVE
+==================================================*/
+header {
+    width: 100%;
+    background: var(--blanco);
+    box-shadow: var(--sombra);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px var(--paddingMobile);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+@media (min-width: 768px) {
+    header {
+        padding: 18px var(--paddingTablet);
+    }
+}
+
+@media (min-width: 1024px) {
+    header {
+        padding: 18px var(--paddingDesktop);
+    }
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex: 1;
+    min-width: 200px;
+}
+
+.logo i {
+    font-size: 32px;
+    color: var(--verde);
+}
+
+@media (min-width: 768px) {
+    .logo i {
+        font-size: 40px;
+    }
+}
+
+.logo h1 {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+@media (min-width: 768px) {
+    .logo h1 {
+        font-size: 28px;
+    }
+}
+
+.logo p {
+    color: var(--grisOscuro);
+    font-size: 12px;
+}
+
+@media (min-width: 768px) {
+    .logo p {
+        font-size: 14px;
+    }
+}
+
+/*==================================================
+BOTÓN REGISTRAR - RESPONSIVE
+==================================================*/
+#btnRegistrar {
+    border: none;
+    background: var(--verde);
+    color: white;
+    padding: 12px 20px;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: .3s;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    white-space: nowrap;
+}
+
+@media (min-width: 768px) {
+    #btnRegistrar {
+        padding: 14px 28px;
+        font-size: 16px;
+        gap: 10px;
+    }
+}
+
+#btnRegistrar:hover {
+    background: var(--verdeHover);
+    transform: translateY(-2px);
+}
+
+#btnRegistrar i {
+    font-size: 16px;
+}
+
+@media (min-width: 768px) {
+    #btnRegistrar i {
+        font-size: 18px;
+    }
+}
+
+/*==================================================
+BUSCADOR - RESPONSIVE
+==================================================*/
+.busqueda {
+    width: 100%;
+    padding: 25px var(--paddingMobile);
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+@media (min-width: 768px) {
+    .busqueda {
+        padding: 35px var(--paddingTablet);
+        gap: 20px;
+    }
+}
+
+@media (min-width: 1024px) {
+    .busqueda {
+        padding: 35px var(--paddingDesktop);
+    }
+}
+
+.inputBuscar {
+    flex: 1;
+    min-width: 250px;
+    max-width: 100%;
+    background: white;
+    border-radius: 14px;
+    box-shadow: var(--sombra);
+    display: flex;
+    align-items: center;
+    padding: 0 14px;
+}
+
+@media (min-width: 768px) {
+    .inputBuscar {
+        min-width: 320px;
+        max-width: 700px;
+        padding: 0 18px;
+    }
+}
+
+.inputBuscar i {
+    color: #888;
+    font-size: 16px;
+}
+
+@media (min-width: 768px) {
+    .inputBuscar i {
+        font-size: 18px;
+    }
+}
+
+.inputBuscar input {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    outline: none;
+    font-size: 14px;
+    background: transparent;
+}
+
+@media (min-width: 768px) {
+    .inputBuscar input {
+        padding: 16px;
+        font-size: 16px;
+    }
+}
+
+/*==================================================
+SELECT CIUDAD - RESPONSIVE
+==================================================*/
+#ciudadFiltro {
+    padding: 14px;
+    border: none;
+    outline: none;
+    border-radius: 12px;
+    background: white;
+    box-shadow: var(--sombra);
+    min-width: 160px;
+    font-size: 14px;
+    cursor: pointer;
+    width: 100%;
+}
+
+@media (min-width: 768px) {
+    #ciudadFiltro {
+        padding: 16px;
+        min-width: 220px;
+        font-size: 15px;
+        width: auto;
+    }
+}
+
+/*==================================================
+CONTENEDOR PRINCIPAL - RESPONSIVE
+==================================================*/
+main {
+    width: 100%;
+    padding: 20px var(--paddingMobile) 40px;
+}
+
+@media (min-width: 768px) {
+    main {
+        padding: 20px var(--paddingTablet) 60px;
+    }
+}
+
+@media (min-width: 1024px) {
+    main {
+        padding: 20px var(--paddingDesktop) 60px;
+    }
+}
+
+.contenedorEmpresas {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+@media (min-width: 480px) {
+    .contenedorEmpresas {
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 25px;
+    }
+}
+
+@media (min-width: 768px) {
+    .contenedorEmpresas {
+        grid-template-columns: repeat(auto-fit, minmax(330px, 1fr));
+        gap: 30px;
+    }
+}
+
+/*==================================================
+TARJETAS DE EMPRESAS - RESPONSIVE
+==================================================*/
+.card {
+    background: var(--blanco);
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: var(--sombra);
+    transition: .35s;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 18px 35px rgba(0,0,0,.18);
+}
+
+@media (min-width: 768px) {
+    .card:hover {
+        transform: translateY(-8px);
+    }
+}
+
+/*==================================================
+IMAGEN - RESPONSIVE
+==================================================*/
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+@media (min-width: 768px) {
+    .card img {
+        height: 240px;
+    }
+}
+
+/*==================================================
+CONTENIDO - RESPONSIVE
+==================================================*/
+.cardBody {
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    flex: 1;
+}
+
+@media (min-width: 768px) {
+    .cardBody {
+        padding: 22px;
+        gap: 14px;
+    }
+}
+
+.cardBody h2 {
+    font-size: 20px;
+    color: var(--negro);
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+@media (min-width: 768px) {
+    .cardBody h2 {
+        font-size: 23px;
+    }
+}
+
+.cardBody p {
+    color: var(--grisOscuro);
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+@media (min-width: 768px) {
+    .cardBody p {
+        font-size: 15px;
+    }
+}
+
+/*==================================================
+CIUDAD Y DISTRITO
+==================================================*/
+.ciudad,
+.distrito {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+}
+
+@media (min-width: 768px) {
+    .ciudad,
+    .distrito {
+        font-size: 15px;
+    }
+}
+
+.ciudad {
+    color: var(--azul);
+    font-weight: 600;
+}
+
+.ciudad i {
+    font-size: 15px;
+}
+
+.distrito {
+    color: #666;
+}
+
+.distrito i {
+    color: #888;
+}
+
+/*==================================================
+BOTONES DE TARJETA - RESPONSIVE
+==================================================*/
+.botones {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-top: 8px;
+}
+
+@media (min-width: 480px) {
+    .botones {
+        gap: 12px;
+    }
+}
+
+.botones a {
+    text-decoration: none;
+}
+
+.botones button {
+    width: 100%;
+    border: none;
+    border-radius: 10px;
+    padding: 12px;
+    cursor: pointer;
+    font-size: 13px;
+    font-weight: 600;
+    transition: .3s;
+}
+
+@media (min-width: 768px) {
+    .botones button {
+        border-radius: 12px;
+        padding: 14px;
+        font-size: 15px;
+    }
+}
+
+.btnWhatsapp {
+    background: #25D366;
+    color: white;
+}
+
+.btnWhatsapp:hover {
+    background: #1fa955;
+}
+
+.btnFacebook {
+    background: #1877F2;
+    color: white;
+}
+
+.btnFacebook:hover {
+    background: #115fca;
+}
+
+.btnCatalogo {
+    background: #F59E0B;
+    color: white;
+}
+
+.btnCatalogo:hover {
+    background: #d88700;
+}
+
+.btnUbicacion {
+    background: var(--verde);
+    color: white;
+}
+
+.btnUbicacion:hover {
+    background: var(--verdeHover);
+}
+
+/*==================================================
+ETIQUETAS
+==================================================*/
+.verificada {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: #dcfce7;
+    color: #166534;
+    padding: 6px 12px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 700;
+    width: max-content;
+}
+
+@media (min-width: 768px) {
+    .verificada {
+        gap: 8px;
+        padding: 8px 14px;
+        font-size: 13px;
+    }
+}
+
+.verificada i {
+    color: #22c55e;
+}
+
+.fechaRegistro {
+    font-size: 12px;
+    color: #888;
+    margin-top: 4px;
+}
+
+@media (min-width: 768px) {
+    .fechaRegistro {
+        font-size: 13px;
+        margin-top: 5px;
+    }
+}
+
+.estado {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 5px 12px;
+    border-radius: 25px;
+    font-size: 12px;
+    font-weight: 600;
+    width: max-content;
+}
+
+@media (min-width: 768px) {
+    .estado {
+        padding: 7px 14px;
+        font-size: 13px;
+    }
+}
+
+.estado.activo {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.estado.pendiente {
+    background: #fef3c7;
+    color: #b45309;
+}
+
+.estado.inactivo {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+/*==================================================
+MODAL - RESPONSIVE
+==================================================*/
+.modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,.65);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    padding: 16px;
+    z-index: 9999;
+    overflow-y: auto;
+}
+
+@media (min-width: 768px) {
+    .modal {
+        padding: 25px;
+    }
+}
+
+.modalContenido {
+    width: 100%;
+    max-width: 700px;
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0 20px 50px rgba(0,0,0,.25);
+    padding: 24px;
+    position: relative;
+    animation: modalEntrada .35s ease;
+    margin: auto;
+}
+
+@media (min-width: 768px) {
+    .modalContenido {
+        padding: 35px;
+    }
+}
+
+@keyframes modalEntrada {
+    from {
+        opacity: 0;
+        transform: translateY(-30px) scale(.96);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+#cerrarModal {
+    position: absolute;
+    right: 12px;
+    top: 12px;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: #f3f4f6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: .3s;
+    border: none;
+}
+
+@media (min-width: 768px) {
+    #cerrarModal {
+        right: 20px;
+        top: 20px;
+        width: 40px;
+        height: 40px;
+    }
+}
+
+#cerrarModal:hover {
+    background: #ef4444;
+    color: white;
+}
+
+#cerrarModal i {
+    font-size: 18px;
+}
+
+@media (min-width: 768px) {
+    #cerrarModal i {
+        font-size: 20px;
+    }
+}
+
+.modalContenido h2 {
+    text-align: center;
+    margin-bottom: 24px;
+    font-size: 24px;
+    color: var(--negro);
+}
+
+@media (min-width: 768px) {
+    .modalContenido h2 {
+        margin-bottom: 30px;
+        font-size: 30px;
+    }
+}
+
+#formEmpresa {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+#formEmpresa input,
+#formEmpresa textarea,
+#formEmpresa select {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #d1d5db;
+    border-radius: 12px;
+    font-size: 14px;
+    font-family: 'Poppins', sans-serif;
+    transition: .25s;
+    outline: none;
+}
+
+@media (min-width: 768px) {
+    #formEmpresa input,
+    #formEmpresa textarea,
+    #formEmpresa select {
+        padding: 15px 18px;
+        font-size: 15px;
+    }
+}
+
+#formEmpresa input:focus,
+#formEmpresa textarea:focus,
+#formEmpresa select:focus {
+    border-color: var(--verde);
+    box-shadow: 0 0 0 4px rgba(46,139,87,.15);
+}
+
+#formEmpresa textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+@media (min-width: 768px) {
+    #formEmpresa textarea {
+        min-height: 130px;
+    }
+}
+
+#formEmpresa label {
+    font-weight: 600;
+    color: #444;
+    margin-top: 4px;
+}
+
+@media (min-width: 768px) {
+    #formEmpresa label {
+        margin-top: 6px;
+    }
+}
+
+input[type=file] {
+    padding: 10px;
+    border: 2px dashed #d1d5db;
+    background: #fafafa;
+    cursor: pointer;
+}
+
+input[type=file]:hover {
+    border-color: var(--verde);
+}
+
+#formEmpresa button {
+    margin-top: 12px;
+    border: none;
+    background: var(--verde);
+    color: white;
+    padding: 14px;
+    border-radius: 14px;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: .3s;
+}
+
+@media (min-width: 768px) {
+    #formEmpresa button {
+        margin-top: 15px;
+        padding: 18px;
+        font-size: 17px;
+    }
+}
+
+#formEmpresa button:hover {
+    background: var(--verdeHover);
+    transform: translateY(-2px);
+}
+
+::placeholder {
+    color: #999;
+}
+
+.modal::-webkit-scrollbar {
+    width: 8px;
+}
+
+.modal::-webkit-scrollbar-thumb {
+    background: #bdbdbd;
+    border-radius: 20px;
+}
+
+.modal::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+/*==================================================
+MENSAJE DE PAGO - RESPONSIVE
+==================================================*/
+.mensajePago {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,.70);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    padding: 16px;
+    z-index: 99999;
+}
+
+@media (min-width: 768px) {
+    .mensajePago {
+        padding: 25px;
+    }
+}
+
+.mensajeContenido {
+    width: 100%;
+    max-width: 480px;
+    background: white;
+    border-radius: 18px;
+    padding: 24px;
+    text-align: center;
+    box-shadow: 0 20px 50px rgba(0,0,0,.25);
+    animation: mensajeEntrada .35s ease;
+}
+
+@media (min-width: 768px) {
+    .mensajeContenido {
+        padding: 35px;
+    }
+}
+
+@keyframes mensajeEntrada {
+    from {
+        opacity: 0;
+        transform: scale(.9);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.mensajeContenido h2 {
+    color: var(--verde);
+    margin-bottom: 12px;
+    font-size: 24px;
+}
+
+@media (min-width: 768px) {
+    .mensajeContenido h2 {
+        margin-bottom: 15px;
+        font-size: 30px;
+    }
+}
+
+.mensajeContenido p {
+    color: #555;
+    line-height: 1.6;
+    margin: 10px 0;
+    font-size: 14px;
+}
+
+@media (min-width: 768px) {
+    .mensajeContenido p {
+        line-height: 1.8;
+        margin: 12px 0;
+        font-size: 15px;
+    }
+}
+
+.qrYape {
+    width: 200px;
+    max-width: 100%;
+    margin: 16px auto;
+    display: block;
+    border-radius: 14px;
+    border: 4px solid #f2f2f2;
+}
+
+@media (min-width: 768px) {
+    .qrYape {
+        width: 240px;
+        margin: 20px auto;
+    }
+}
+
+#cerrarPago {
+    width: 100%;
+    margin-top: 20px;
+    padding: 14px;
+    border: none;
+    background: var(--verde);
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+@media (min-width: 768px) {
+    #cerrarPago {
+        margin-top: 25px;
+        padding: 16px;
+        font-size: 17px;
+    }
+}
+
+#cerrarPago:hover {
+    background: var(--verdeHover);
+}
+
+/*==================================================
+MENSAJES DEL SISTEMA - RESPONSIVE
+==================================================*/
+.cargando,
+.vacio,
+.error {
+    width: 100%;
+    background: white;
+    border-radius: 18px;
+    padding: 30px 20px;
+    text-align: center;
+    box-shadow: var(--sombra);
+}
+
+@media (min-width: 768px) {
+    .cargando,
+    .vacio,
+    .error {
+        padding: 50px;
+    }
+}
+
+.cargando h2 {
+    color: var(--azul);
+}
+
+.vacio h2 {
+    color: #777;
+}
+
+.error h2 {
+    color: #dc2626;
+}
+
+.loader {
+    width: 50px;
+    height: 50px;
+    border: 5px solid #e5e7eb;
+    border-top: 5px solid var(--verde);
+    border-radius: 50%;
+    margin: 20px auto;
+    animation: girar 1s linear infinite;
+}
+
+@media (min-width: 768px) {
+    .loader {
+        width: 60px;
+        height: 60px;
+        border: 6px solid #e5e7eb;
+        border-top: 6px solid var(--verde);
+        margin: 25px auto;
+    }
+}
+
+@keyframes girar {
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+/*==================================================
+FOOTER - RESPONSIVE
+==================================================*/
+footer {
+    background: #1f2937;
+    color: white;
+    text-align: center;
+    padding: 25px var(--paddingMobile);
+    margin-top: 40px;
+}
+
+@media (min-width: 768px) {
+    footer {
+        padding: 35px var(--paddingTablet);
+        margin-top: 60px;
+    }
+}
+
+footer p {
+    font-size: 13px;
+    letter-spacing: .5px;
+}
+
+@media (min-width: 768px) {
+    footer p {
+        font-size: 15px;
+    }
+}
+
+/*==================================================
+ANIMACIONES GENERALES
+==================================================*/
+.fade {
+    animation: fade .4s ease;
+}
+
+@keyframes fade {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+.oculto {
+    display: none;
+}
+
+.visible {
+    display: block;
+}
+
+button {
+    font-family: 'Poppins', sans-serif;
+}
+
+button:active {
+    transform: scale(.98);
+}
+
+::selection {
+    background: var(--verde);
+    color: white;
+}
+
+.btn-whatsapp-pago {
+    display: inline-block;
+    background: #25D366;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+.btn-whatsapp-pago:hover {
+    background: #1fa955;
+}
+
+
+
+
+/*==================================================
+PANEL DE ADMINISTRACIÓN - RESPONSIVE
+==================================================*/
+
+/* Botón flotante de administración */
+#btnAdmin {
+    background: #1f2937;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    font-size: 22px;
+    cursor: pointer;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    transition: all .3s ease;
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#btnAdmin:hover {
+    transform: scale(1.1);
+    background: #374151;
+}
+
+/* Ajuste para móviles */
+@media (max-width: 768px) {
+    #btnAdmin {
+        width: 44px;
+        height: 44px;
+        font-size: 18px;
+        bottom: 15px;
+        right: 15px;
+    }
+}
+
+/* Panel de administración */
+#panelAdmin {
+    display: none;
+    position: fixed;
+    bottom: 80px;
+    right: 20px;
+    width: 380px;
+    max-width: calc(100% - 40px);
+    max-height: 70vh;
+    overflow-y: auto;
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+    padding: 24px;
+    z-index: 9999;
+    font-family: 'Poppins', sans-serif;
+    animation: panelSlideUp .3s ease;
+}
+
+@keyframes panelSlideUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Móviles: panel ocupa casi toda la pantalla */
+@media (max-width: 768px) {
+    #panelAdmin {
+        bottom: 70px;
+        right: 10px;
+        left: 10px;
+        width: auto;
+        max-height: 60vh;
+        padding: 18px;
+        border-radius: 14px;
+    }
+}
+
+/* Título del panel */
+#panelAdmin h3 {
+    margin: 0 0 15px 0;
+    font-size: 18px;
+    font-weight: 700;
+    color: #1f2937;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+@media (max-width: 768px) {
+    #panelAdmin h3 {
+        font-size: 16px;
+        margin-bottom: 12px;
+    }
+}
+
+/* Input de contraseña */
+#claveAdmin {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #d1d5db;
+    border-radius: 10px;
+    font-size: 14px;
+    font-family: 'Poppins', sans-serif;
+    outline: none;
+    transition: .2s;
+    box-sizing: border-box;
+}
+#claveAdmin:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37,99,235,0.15);
+}
+@media (max-width: 768px) {
+    #claveAdmin {
+        font-size: 15px;
+        padding: 14px;
+    }
+}
+
+/* Botón de login */
+#btnLoginAdmin {
+    width: 100%;
+    padding: 12px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+    transition: .3s;
+    font-family: 'Poppins', sans-serif;
+    margin-top: 12px;
+}
+#btnLoginAdmin:hover {
+    background: #1d4ed8;
+    transform: translateY(-1px);
+}
+@media (max-width: 768px) {
+    #btnLoginAdmin {
+        padding: 14px;
+        font-size: 15px;
+    }
+}
+
+/* Lista de empresas pendientes */
+#empresasPendientes {
+    margin-top: 15px;
+    display: none;
+}
+#empresasPendientes ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+#empresasPendientes li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 0;
+    border-bottom: 1px solid #f0f0f0;
+    gap: 10px;
+}
+#empresasPendientes li:last-child {
+    border-bottom: none;
+}
+#empresasPendientes li strong {
+    font-size: 14px;
+    color: #1f2937;
+    display: block;
+}
+#empresasPendientes li small {
+    font-size: 12px;
+    color: #888;
+    word-break: break-all;
+}
+@media (max-width: 768px) {
+    #empresasPendientes li {
+        flex-wrap: wrap;
+        padding: 14px 0;
+    }
+    #empresasPendientes li strong {
+        font-size: 15px;
+    }
+    #empresasPendientes li small {
+        font-size: 13px;
+    }
+}
+
+/* Botón Activar */
+.btn-activar {
+    background: #22c55e;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 16px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: .3s;
+    font-family: 'Poppins', sans-serif;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+.btn-activar:hover {
+    background: #16a34a;
+    transform: scale(1.05);
+}
+@media (max-width: 768px) {
+    .btn-activar {
+        padding: 10px 20px;
+        font-size: 14px;
+    }
+}
+
+/* Mensaje "No hay empresas pendientes" */
+#empresasPendientes p {
+    color: #888;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 14px;
+}
+@media (max-width: 768px) {
+    #empresasPendientes p {
+        font-size: 15px;
+    }
+}
+
+/* Scroll personalizado para el panel */
+#panelAdmin::-webkit-scrollbar {
+    width: 6px;
+}
+#panelAdmin::-webkit-scrollbar-thumb {
+    background: #d1d5db;
+    border-radius: 20px;
+}
+#panelAdmin::-webkit-scrollbar-track {
+    background: transparent;
+}
